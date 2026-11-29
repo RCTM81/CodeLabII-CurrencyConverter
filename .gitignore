@@ -1,0 +1,23 @@
+# Private API key
+api_key.txt
+
+# Visual Studio temporary files
+.vs/
+obj/
+*.user
+*.suo
+
+# Compiled files
+*.exe
+*.pdb
+*.obj
+*.ilk
+
+# Build folders
+Debug/
+Release/
+x64/
+*.ttf
+*.TTF
+*.exp
+*.lib
